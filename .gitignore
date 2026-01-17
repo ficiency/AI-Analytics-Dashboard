@@ -52,10 +52,3 @@ test_pipeline.py
 # Python virtual environment
 etl/venv/
 
-# Docs
-docs/WEBAPP_ARCHITECTURE.md
-docs/SCHEMA_HINTS.md
-docs/EXAMPLE_QUERIES.md
-my-dashboard/public/clave-icon.svg
-my-dashboard/public/clave-logo.png
-my-dashboard/public/logo.svg
