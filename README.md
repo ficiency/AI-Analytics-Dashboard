@@ -2,9 +2,6 @@
 
 An intelligent analytics dashboard that aggregates data from multiple sources (DoorDash, Square, and Toast), processes it through a robust ETL pipeline, and enables users to query business insights through natural language using an AI-powered agent.
 
-**Live Demo:** [View Deployment](https://clave-take-home.vercel.app)  
-*Note: Demo credentials available upon request*
-
 ---
 
 ## TL;DR ⚡
@@ -285,4 +282,6 @@ Send **real-time alerts** when business rules are triggered from source data. Th
 
 ---
 
-Built with attention to data integrity, type safety, and scalability. Feedback and contributions welcome! 🚀
+Built with attention to data integrity, type safety, and scalability. Feedback and contributions welcome! 
+
+Author: Luis Chapa 🚀
