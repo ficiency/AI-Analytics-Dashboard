@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Notes
+todo.txt
+
+# Data
+data/SCHEMA.md
+
+# Test outputs
+test_output/
+test_pipeline.py
+
+
+# Python virtual environment
+etl/venv/
+
+# Docs
+docs/WEBAPP_ARCHITECTURE.md
+docs/SCHEMA_HINTS.md
+docs/EXAMPLE_QUERIES.md
+my-dashboard/public/clave-icon.svg
+my-dashboard/public/clave-logo.png
+my-dashboard/public/logo.svg
